@@ -60,7 +60,7 @@ Trong bảng tổng hợp đóng góp của nhóm, khúc 0–3 của tôi đư�
 
 Đây là thống kê theo khúc trong báo cáo nhóm, không phải tổng số vật duy nhất của toàn chuỗi; các khúc có frame gối và có thể cùng liên quan đến một Track.
 
-Các file trong `nop_bai/p1/goc/` hiện là snapshot P1 tái dựng từ dữ liệu local sau tracking. Theo [ghi chú nguồn P1](../../nop_bai/p1/NGUON_GOC.md), chúng không phải bản gốc lịch sử trước kiểm chéo. Vì vậy, 41 Shape của khúc tôi không chứng minh số lượng hoặc nội dung gán tay ban đầu của Phase 1.
+Các file trong `nop_bai/p1/goc/` hiện là snapshot P1 tái dựng từ dữ liệu local sau tracking, không phải bản gốc lịch sử trước kiểm chéo. Vì vậy, 41 Shape của khúc tôi không chứng minh số lượng hoặc nội dung gán tay ban đầu của Phase 1.
 
 Ở mức toàn nhóm, bản ghép hiện tại có 23 Track, 232 lượt cuboid và 0 bất đồng tại các frame gối. Đây là kết quả sau xử lý của nhóm; không quy toàn bộ thao tác ghép, kiểm tra hoặc cấp ID thành đóng góp riêng của tôi.
 
@@ -79,7 +79,6 @@ TEAM.md phân công nhóm cùng hiệu chỉnh frame 0 và frame 12, đồng th�
 - P1 tái dựng theo khúc 0–3: [nop_bai/p1/1.json](../../nop_bai/p1/1.json)
 - Snapshot P1 tái dựng trong `goc/`: [nop_bai/p1/goc/1.json](../../nop_bai/p1/goc/1.json)
 - Bản ghép P1 / P2: [nop_bai/p1/nhom.json](../../nop_bai/p1/nhom.json), [nop_bai/p2/nhom.json](../../nop_bai/p2/nhom.json)
-- Nguồn gốc các snapshot P1: [nop_bai/p1/NGUON_GOC.md](../../nop_bai/p1/NGUON_GOC.md)
 - Sổ ID, quyết định và kiểm chéo: [SO_ID.csv](../../SO_ID.csv), [QUYET_DINH.md](../../QUYET_DINH.md), [KIEM_CHEO.md](../../KIEM_CHEO.md)
 - Tổng hợp đóng góp nhóm: [group_report.md](group_report.md)
 

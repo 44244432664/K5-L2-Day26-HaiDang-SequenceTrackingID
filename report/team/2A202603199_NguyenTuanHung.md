@@ -33,7 +33,7 @@ Hiện không có bảng lưu đầy đủ số lượng bất đồng ban đầ
 
 Trong bản Phase 1 tái dựng, khúc của tôi được tổng hợp là **44 Shape**. Đây là số liệu của bản tái dựng sau tracking, không phải số Shape trong bản gốc Phase 1 trước tracking.
 
-Hiện đã có snapshot tại `nop_bai/p1/goc/4.json`, nhưng theo [ghi chú nguồn P1](../../nop_bai/p1/NGUON_GOC.md), các snapshot trong thư mục `goc/` được tái dựng từ dữ liệu local sau tracking. Vì vậy, chúng không phải bản gốc lịch sử trước kiểm chéo và không chứng minh được số lượng hoặc nội dung gán ban đầu ở Phase 1.
+Hiện đã có snapshot tại `nop_bai/p1/goc/4.json`; các snapshot trong thư mục `goc/` được tái dựng từ dữ liệu local sau tracking. Vì vậy, chúng không phải bản gốc lịch sử trước kiểm chéo và không chứng minh được số lượng hoặc nội dung gán ban đầu ở Phase 1.
 
 ### Kiểm chéo và xử lý
 
@@ -72,7 +72,6 @@ Báo cáo nhóm ghi nhận bản ghép hiện tại có 23 Track, 232 lượt cu
 - Sổ ID nhóm: [SO_ID.csv](../../SO_ID.csv)
 - Sổ quyết định: [QUYET_DINH.md](../../QUYET_DINH.md)
 - Báo cáo tổng hợp nhóm: [group_report.md](group_report.md)
-- Nguồn gốc các snapshot P1: [NGUON_GOC.md](../../nop_bai/p1/NGUON_GOC.md)
 
 **Giới hạn bằng chứng:** Snapshot `nop_bai/p1/goc/4.json` hiện có là bản tái dựng, không phải bản gốc lịch sử trước tracking. Thống kê bất đồng Phase 1 ban đầu và số lỗi kiểm chéo riêng của tôi cũng chưa có dữ liệu tách riêng.
 

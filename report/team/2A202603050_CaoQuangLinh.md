@@ -17,7 +17,7 @@ Trong phần giữ guideline, nhiệm vụ của em là giúp nhóm trả lời 
 
 ## 3. Đóng góp cụ thể
 
-- **Hiệu chỉnh (frame 0 và 12):** Em đã gán độc lập hai frame rồi cùng nhóm thống nhất cách gán trước khi làm khúc riêng. Phiếu hiệu chỉnh chưa ghi số vật hoặc số bất đồng của em ở từng frame. [Phiếu hiệu chỉnh](../../CP2_HIEU_CHINH.md)
+- **Hiệu chỉnh (frame 0 và 12):** Em đã gán độc lập hai frame rồi cùng nhóm thống nhất cách gán trước khi làm khúc riêng. Phiếu hiệu chỉnh chưa ghi số vật hoặc số bất đồng của em ở từng frame; phiếu không có trong bộ file hiện tại.
 - **Phase 1 (cuboid):** Em đã gán Shape cho khúc 3–7. Tệp Phase 1 hiện lưu 54 Shape trên năm frame. Số đếm này lấy từ bản tái dựng sau tracking. [Dữ liệu Phase 1](../../nop_bai/p1/2.json)
 - **Kiểm chéo & sửa lỗi:** Em kiểm chéo khúc 7–11 của Quân và sửa khúc 3–7 theo góp ý của Đăng. Ở hai đầu khúc, em cùng người phụ trách khúc liền kề đối chiếu các vật xuất hiện trên cùng một frame. Bảng đối chiếu ghi 10 cặp vật ở frame 3 và 9 cặp ở frame 7. [Bảng đối chiếu frame gối](../../DOI_CHIEU_FRAME_GOI.csv)
 - **Phase 2 (tracking & `gid`):** Em nhận `gid` từ Đăng tại frame 3 và bàn giao cho Quân tại frame 7 để một vật giữ cùng mã khi chuyển khúc. Bản chụp khúc của em trước khi thống nhất ID có 13 Track và 1 Shape rời. Bản sau kiểm tra chất lượng (QC) có 13 Track và 0 Shape rời. [Bản chụp Phase 2](../../nop_bai/p2/goc/2.json) · [Bản sau QC](../../nop_bai/p2/2.json)
