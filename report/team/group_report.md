@@ -35,7 +35,7 @@ Dữ liệu dùng hệ tọa độ cố định. Phải có vị trí xe theo t�
 
 ## Bằng chứng và giới hạn
 
-Đã bổ sung năm snapshot P1 vào `nop_bai/p1/goc/` từ bộ P1 local. P1 trong các báo cáo là bản tái dựng sau tracking, không phải bản gốc lịch sử trước kiểm chéo; nhóm cần Coach hướng dẫn cách tính phần bổ sung này. Nguồn và số lượng từng file ghi tại [NGUON_GOC.md](../../nop_bai/p1/NGUON_GOC.md). Phần hiệu chỉnh, kiểm chéo và đóng góp được tổng hợp từ các báo cáo cá nhân ở trên. Nhóm dùng chung tài khoản CVAT; trợ lý hỗ trợ xuất, ghép, rà nhãn và tổng hợp số liệu. Chưa có số đếm bất đồng P1 ban đầu để bổ sung, không quy đổi phần chưa thống kê thành 0 lỗi.
+Đã bổ sung năm snapshot P1 vào `nop_bai/p1/goc/` từ bộ P1 local. P1 trong các báo cáo là bản tái dựng sau tracking, không phải bản gốc lịch sử trước kiểm chéo; nhóm cần Coach hướng dẫn cách tính phần bổ sung này. Phần hiệu chỉnh, kiểm chéo và đóng góp được tổng hợp từ các báo cáo cá nhân ở trên. Nhóm dùng chung tài khoản CVAT; trợ lý hỗ trợ xuất, ghép, rà nhãn và tổng hợp số liệu. Chưa có số đếm bất đồng P1 ban đầu để bổ sung, không quy đổi phần chưa thống kê thành 0 lỗi.
 
 ## Bài học và đề xuất quy trình
 
@@ -45,4 +45,4 @@ Dữ liệu dùng hệ tọa độ cố định. Phải có vị trí xe theo t�
 - Lưu số liệu bất đồng trước/sau từng phase và giữ bản gốc trước tracking; phân biệt QC nhãn với kiểm tra thao tác sao chép.
 - Sao lưu bản trước sửa và đối chiếu dữ liệu hai task trước khi đồng bộ.
 
-[Phân công](../../TEAM.md) · [Bằng chứng QC](../../QC_POINTCLOUD.csv)
+[Phân công](../../TEAM.md)
