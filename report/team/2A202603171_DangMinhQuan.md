@@ -20,7 +20,7 @@ Theo [TEAM.md](../../TEAM.md), tôi phụ trách khúc frame 7–11 ở cả hai
 - Trong Phase 2, nhận `gid` ở frame 7 từ Linh trước khi cấp số mới, nối Track trong khúc và bàn giao `gid` ở frame 11 cho Hưng; cùng trưởng nhóm xử lý các lỗi ID trong file bất đồng Phase 2.
 - Điều phối chuỗi cấp số theo thứ tự Đăng → Linh → Quân → Hưng → Thái: dùng số nguyên dương liên tiếp, kế thừa ID ở frame gối trước khi cấp tiếp, ghi đúng STT người cấp; rà không trùng số giữa hai vật, không đổi lớp và không sót `gid`, kể cả cuboid chỉ xuất hiện một frame.
 
-Nhóm dùng chung một tài khoản CVAT. Trợ lý có hỗ trợ một số thao tác kỹ thuật theo chỉ định (xuất file, ghép, rà nhãn và tổng hợp số liệu); phần hỗ trợ này không được ghi thành thao tác gán tay của tôi.
+Nhóm dùng chung một tài khoản CVAT. Theo phân công, tôi giữ sổ ID và phụ trách kiểm tra thông tin `gid`; một số thao tác kỹ thuật như xuất file, ghép, rà nhãn và tổng hợp số liệu. Phần hỗ trợ này không được tính thành thao tác gán nhãn thủ công của tôi.
 
 ## 3. Công việc và kết quả
 
@@ -46,11 +46,11 @@ Biên bản kiểm chéo ghi nhận hai lần ghép hiện tại có **0 bất �
 
 Thống kê theo khúc trong báo cáo nhóm cho khúc 7–11:
 
-| Bộ dữ liệu khúc 7–11 | Kết quả tổng hợp |
-|---|---:|
+| Bộ dữ liệu khúc 7–11       | Kết quả tổng hợp |
+| -------------------------- | ---------------: |
 | P2 trước khi thống nhất ID | 9 Track, 1 Shape |
-| P2 sau QC | 9 Track, 1 Shape |
-| P1 tái dựng sau tracking | 41 Shape |
+| P2 sau QC                  | 9 Track, 1 Shape |
+| P1 tái dựng sau tracking   |         41 Shape |
 
 Số liệu này mô tả phần khúc được tổng hợp; do các khúc có frame gối và Track nối qua nhiều khúc, không cộng trực tiếp số của từng thành viên để suy ra số đối tượng duy nhất của toàn chuỗi.
 
