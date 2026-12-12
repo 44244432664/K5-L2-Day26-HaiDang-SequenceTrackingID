@@ -22,4 +22,4 @@ Trưởng nhóm; thực hiện chỉnh sửa và hoàn tất QC task 53 trên ch
 
 Chỉ rõ frame mốc, khoảng hiện diện và hướng riêng/hướng chung trước khi chỉnh hàng loạt; lưu bản trước sửa và đối chiếu dữ liệu khi đồng bộ giữa hai task.
 
-Số liệu trong bảng được tổng hợp từ task của khúc phụ trách. Nhóm dùng chung tài khoản CVAT. Bản gốc P1 trước tracking chưa được lưu; P1 trong bảng là bản tái dựng sau tracking.
+Số liệu trong bảng được tổng hợp từ task của khúc phụ trách. Nhóm dùng chung tài khoản CVAT. P1 trong bảng là bản tái dựng sau tracking. Snapshot P1 trong `goc/` được bổ sung từ bộ local; không phải bản gốc lịch sử trước kiểm chéo. Xem [nguồn P1](../../nop_bai/p1/NGUON_GOC.md).

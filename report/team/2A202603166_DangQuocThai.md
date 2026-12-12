@@ -22,4 +22,4 @@ Kiểm hướng và kích thước; đã gán độc lập frame 0, 12, cùng nh
 
 Ghi rõ frame mốc và khoảng hiện diện khi chỉnh hướng; kiểm tra hình học sau thao tác đồng bộ hàng loạt.
 
-Số liệu trong bảng được tổng hợp từ task của khúc phụ trách. Nhóm dùng chung tài khoản CVAT. Bản gốc P1 trước tracking chưa được lưu; P1 trong bảng là bản tái dựng sau tracking.
+Số liệu trong bảng được tổng hợp từ task của khúc phụ trách. Nhóm dùng chung tài khoản CVAT. P1 trong bảng là bản tái dựng sau tracking. Snapshot P1 trong `goc/` được bổ sung từ bộ local; không phải bản gốc lịch sử trước kiểm chéo. Xem [nguồn P1](../../nop_bai/p1/NGUON_GOC.md).

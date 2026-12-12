@@ -35,7 +35,7 @@ Dữ liệu dùng hệ tọa độ cố định. Phải có vị trí xe theo t�
 
 ## Bằng chứng và giới hạn
 
-Chưa có năm tệp Phase 1 gốc trước tracking. Nhóm cần Coach xác nhận cách xử lý phần thiếu này. P1 trong các báo cáo là bản tái dựng sau tracking, không phải bản gốc trước kiểm chéo. Phần hiệu chỉnh, kiểm chéo và đóng góp được tổng hợp từ các báo cáo cá nhân ở trên. Nhóm dùng chung tài khoản CVAT; trợ lý hỗ trợ xuất, ghép, rà nhãn và tổng hợp số liệu. Chưa có số đếm bất đồng P1 ban đầu để bổ sung, không quy đổi phần chưa thống kê thành 0 lỗi.
+Đã bổ sung năm snapshot P1 vào `nop_bai/p1/goc/` từ bộ P1 local. P1 trong các báo cáo là bản tái dựng sau tracking, không phải bản gốc lịch sử trước kiểm chéo; nhóm cần Coach hướng dẫn cách tính phần bổ sung này. Nguồn và số lượng từng file ghi tại [NGUON_GOC.md](../../nop_bai/p1/NGUON_GOC.md). Phần hiệu chỉnh, kiểm chéo và đóng góp được tổng hợp từ các báo cáo cá nhân ở trên. Nhóm dùng chung tài khoản CVAT; trợ lý hỗ trợ xuất, ghép, rà nhãn và tổng hợp số liệu. Chưa có số đếm bất đồng P1 ban đầu để bổ sung, không quy đổi phần chưa thống kê thành 0 lỗi.
 
 ## Bài học và đề xuất quy trình
 
