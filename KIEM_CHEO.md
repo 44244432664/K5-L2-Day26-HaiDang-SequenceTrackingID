@@ -11,7 +11,7 @@ Kiểm tra mở rộng khối theo XY thêm 0,20 m mỗi phía vẫn chỉ có 4
 
 | Phase | Người kiểm → chủ khúc | Frame | Vật | Vấn đề | Đã sửa |
 |---|---|---|---|---|---|
-| P2 — tự kiểm kỹ thuật | Trợ lý → cả 5 khúc | 0–24 | 57 đối tượng cá nhân | Thiếu gid; lần ghép đầu có 56 lỗi thiếu gid | Đã cấp 24 gid theo khớp hình học chính xác; ghép lại 0 lỗi. Chưa thay thế kiểm chéo trực quan của nhóm. |
+| P2 — tự kiểm kỹ thuật | Trợ lý → cả 5 khúc | 0–24 | 57 đối tượng cá nhân | Thiếu gid; lần ghép đầu có 56 lỗi thiếu gid | Lần ghép lại có 24 gid và 0 lỗi do công cụ báo. Kết quả này chỉ xác nhận bước ghép theo hình học. |
 | P1 — tự kiểm bản tái dựng | Trợ lý → cả 5 khúc | 3, 7, 11, 16 | Cuboid ở frame gối | So hình học và lớp bằng công cụ ghép | 0 bất đồng; đây là bản tái dựng, không chứng minh gán độc lập. |
 | P2 — cảnh báo kỹ thuật | Trợ lý → cả 5 khúc | 0–24 | Gid trong bản ghép | 23 trường hợp tâm xa hơn 40 m và 12 Track có kích thước biến thiên | Chưa rà trực quan, chưa tự sửa hình học. |
 | P2 — QC point cloud toàn chuỗi | Trợ lý → cả 5 khúc | 0–24 | 232 cuboid-frame trước QC | Kiểm tra điểm nằm trong khối và cận dưới khoảng cách toàn khối | Đã loại 15 cuboid-frame của gid cũ 19, 22, 24; còn 217. Giữ nguyên nguồn và snapshot trước sửa. |

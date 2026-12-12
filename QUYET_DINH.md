@@ -8,7 +8,7 @@ Bản P2 hiện tại có 23 Track, 232 lượt cuboid. [Mở job 99](http://loc
 
 | # | Frame, vật | Câu hỏi | Đã chốt | Người ghi |
 |---|---|---|---|---|
-| KT1 | Frame gối 3, 7, 11, 16 | Cách thống nhất gid của 5 khúc | Trợ lý nối 33 cặp cùng lớp và toàn bộ hình học khớp chính xác, cấp 24 gid; không đổi hình học. Chờ nhóm rà trực quan, không phải biên bản đồng thuận CP2. | Trợ lý — xử lý kỹ thuật |
+| KT1 | Frame gối 3, 7, 11, 16 | Cách thống nhất gid của 5 khúc | Ở lần ghép này, trợ lý đối chiếu lớp và hình học tại bốn frame gối. Có 33 cặp khớp chính xác, cho 24 gid sau ghép. Nhóm cần kiểm tra danh tính từng vật trên ảnh trước khi xác nhận. | Trợ lý — xử lý kỹ thuật |
 | KT2 | Phase 1 | Không có bản lưu trước tracking | Tái dựng Shape từ dữ liệu tracking; ghi rõ đây là snapshot tái dựng, không phải bản gốc lịch sử trước kiểm chéo. | Trợ lý — theo xác nhận thiếu backup của người dùng |
 | KT3 | Gid cũ 19, 22, 24; 15 cuboid-frame | Khối ngoài phạm vi 40 m | Dùng cận dưới khoảng cách tâm XY trừ nửa đường chéo 3D của khối: toàn khối vẫn xa hơn 40 m. Loại khỏi bản làm việc, giữ snapshot trước sửa và đánh lại 21 gid liên tiếp; cập nhật sổ ID hiện hành. | Trợ lý — kiểm tra số học, không phải biểu quyết nhóm |
 | KT4 | 8 cuboid-frame dưới 10 điểm; 17 cảnh báo hình học còn lại | Có tự xóa hoặc sửa khối không? | Chưa đủ căn cứ phân biệt che khuất, lệch khối, điểm nền hoặc giao vùng 40 m; giữ nguyên để rà trực quan. | Trợ lý — giới hạn kết luận |
