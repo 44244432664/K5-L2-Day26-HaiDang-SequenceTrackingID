@@ -1,5 +1,12 @@
 # Biên bản kiểm chéo
 
+## Đối chiếu bản xuất với lịch sử Git
+
+- **Phase 1.** [Ghi chú tại lần lưu đầu](https://github.com/44244432664/K5-L2-Day26-HaiDang-SequenceTrackingID/blob/18f96b4/nop_bai/p1/NGUON_GOC.md) xác nhận các Shape được tái dựng sau tracking. Các tệp P1 hiện hành ở `nop_bai/p1/1.json` đến `5.json` và `nhom.json` khớp với commit `4eca175`. Năm bản sao trong `p1/goc/` được bổ sung tại `5c279c0`. Lịch sử đã kiểm tra đến `98aad62` chưa xác nhận được lần push đúng mốc với thông điệp `Phase 1`.
+- **Phase 2.** Tại cùng commit `18f96b4`, năm [bản xuất trước khi cấp mã](https://github.com/44244432664/K5-L2-Day26-HaiDang-SequenceTrackingID/tree/18f96b4/nop_bai/p2/goc) có lần lượt 11, 14, 10, 10 và 12 đối tượng. Cả 57 trường `gid` đều trống. Năm [bản sau khi cấp mã](https://github.com/44244432664/K5-L2-Day26-HaiDang-SequenceTrackingID/tree/18f96b4/nop_bai/p2) có đủ 57 giá trị `gid`. Khi bỏ qua giá trị `gid`, nội dung JSON của từng cặp khớp hoàn toàn. [Biên bản cùng thời điểm](https://github.com/44244432664/K5-L2-Day26-HaiDang-SequenceTrackingID/blob/18f96b4/KIEM_CHEO.md) ghi nhận bước cấp mã theo hình học. Số đối tượng trống mã và số lỗi công cụ ghép báo là hai phép đếm khác nhau.
+
+## Các lượt kiểm tra dữ liệu
+
 Bản P2 hiện tại có 23 Track, 232 lượt cuboid. [Mở job 99](http://localhost:8080/tasks/96/jobs/99). Hai đoạn gid cũ 13 và 15 đã nối thành gid 13 (Pedestrian). Gid cũ 24 hiện mang số 15. Job 98 lưu bản trước sửa.
 
 Ở frame 6–7, tâm khối dịch 0,34 m. Sai lệch so với ngoại suy từ frame 4–6 khoảng 0,10 m. Camera cho thấy nhóm người đi bộ phía sau xe đạp dựng. Ba frame 4–6 giữ đủ 39, 37 và 42 điểm khi dùng kích thước Pedestrian của đoạn kế tiếp. Kết luận danh tính dựa trên quỹ đạo và ảnh, chưa có phép chiếu camera–LiDAR đã hiệu chuẩn.
