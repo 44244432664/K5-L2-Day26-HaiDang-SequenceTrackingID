@@ -6,72 +6,68 @@
 - MSSV: 2A202603166
 - Email: quocthai290103@gmail.com
 - STT: 5
-- Khúc phụ trách: frame 16–24; frame 16 gối với Nguyễn Tuấn Hưng
+- Khúc phụ trách: frame 16–24; frame 16 gối với khúc của Nguyễn Tuấn Hưng
 - Vai trò: Kiểm hướng và kích thước
+
+Theo [TEAM.md](../../TEAM.md), tôi phụ trách rà hướng, kích thước và độ khít của cuboid; phối hợp kiểm tra các frame gối và bàn giao `gid` giữa hai khúc liền kề.
 
 ## 2. Phần việc được phân công
 
-Theo [TEAM.md](../../TEAM.md), tôi phụ trách khúc frame 16–24 và vai trò kiểm hướng, kích thước. Phần việc được giao gồm:
-
-- Cùng nhóm gán độc lập frame 0 và frame 12, sau đó đối chiếu để thống nhất cách gán.
-- Tự gán cuboid Shape trong khúc ở Phase 1, để trống `gid`, và giữ snapshot trước kiểm chéo.
-- Kiểm chéo khúc frame 0–3 của Nguyễn Hải Đăng ở cả hai phase; sửa khúc của mình theo góp ý của Nguyễn Tuấn Hưng.
-- Đối chiếu vật tại frame gối 16 với Hưng; nhận `gid`, nối Track trong khúc và kiểm tra ID trước khi bàn giao bộ kết quả.
-- Rà các frame gối 3, 7, 11, 16 về độ khít, đáy khối, hướng và kích thước; chú ý khối không co theo phần nhìn thấy, sai lệch kích thước quá 15% hoặc hướng quá 15°.
-- Cùng trưởng nhóm rà hướng/kích thước trên bản ghép; chuyển ca còn nghi vấn cho người giữ khúc và Hưng ghi trạng thái kiểm tra.
+- Tham gia hiệu chỉnh chung tại frame 0 và frame 12 trước khi nhóm chia khúc.
+- Gán cuboid trong khúc frame 16–24 ở Phase 1; lưu bản theo khúc trước khi kiểm chéo.
+- Kiểm chéo khúc frame 0–3 của Nguyễn Hải Đăng ở hai phase và sửa khúc của mình theo góp ý từ Nguyễn Tuấn Hưng.
+- Đối chiếu vật tại frame gối 16 với Hưng; nhận các `gid` đã có trước khi nối Track đến frame 24 và cấp mã mới cho vật phát sinh trong khúc.
+- Rà độ khít, đáy cuboid, hướng và độ ổn định kích thước; báo lại những trường hợp cần kiểm tra thêm thay vì tự kết luận khi dữ liệu chưa đủ.
 
 ## 3. Công việc và kết quả
 
 ### Hiệu chỉnh frame 0 và frame 12
 
-Tôi cùng nhóm tham gia gán độc lập hai frame mốc, rồi so lớp, hướng và kích thước để thống nhất cách gán trước khi chia khúc. Đây là hoạt động chung của nhóm; hiện không có bảng tách riêng số bất đồng ban đầu hoặc độ chính xác của từng thành viên.
+Báo cáo nhóm ghi nhận tôi cùng các thành viên đã tham gia gán độc lập frame 0 và frame 12, sau đó đối chiếu để thống nhất cách gán. Đây là hoạt động hiệu chỉnh chung. Bộ hồ sơ hiện không lưu riêng kết quả từng frame hoặc số bất đồng của cá nhân tôi, nên tôi không đưa ra số liệu riêng cho phần này.
 
 ### Phase 1 — cuboid
 
-Khúc 16–24 có **85 Shape** trong tệp Phase 1 hiện tại: **35 Car** và **50 Pedestrian**. Đây là thống kê từ [tệp P1 của khúc](../../nop_bai/p1/5.json), không phải số đo riêng về số lỗi đã sửa.
+Theo thống kê của nhóm, khúc frame 16–24 có **85 Shape** trong bộ P1 tái dựng. Con số này là số Shape của bản tái dựng sau tracking, không phải số đo xác nhận số lượng tôi đã gán độc lập trong Phase 1.
 
-Snapshot P1 trong `nop_bai/p1/goc/5.json` được bổ sung từ bộ dữ liệu tái dựng sau tracking; không phải bản gốc lịch sử trước kiểm chéo. Vì vậy, 85 Shape không chứng minh số lượng hoặc nội dung gán tay ban đầu của Phase 1.
+Các tệp `nop_bai/p1/goc/` được bổ sung từ bộ P1 local sau tracking. Chúng không phải bản gốc lịch sử trước tracking hoặc trước kiểm chéo, nên không thể dùng để xác nhận chính xác nội dung gán ban đầu của cá nhân. [Nguồn gốc P1](../../nop_bai/p1/NGUON_GOC.md)
 
-### Phase 2 — nhận và nối `gid`
+### Kiểm chéo và đối chiếu frame gối
 
-Tại frame gối 16, tôi đối chiếu các vật với khúc của Hưng để kế thừa ID đúng vật. Bản P2 sau xử lý theo khúc có **11 Track** — 4 Car và 7 Pedestrian — cùng **1 Shape Car** ở frame 19. Các ID trong tệp gồm:
+Theo phân công, tôi kiểm chéo khúc frame 0–3 của Nguyễn Hải Đăng ở hai phase và sửa khúc của mình theo góp ý từ Hưng. Tại frame 16, tôi đối chiếu với khúc liền trước để giữ cùng vật, lớp và `gid` qua điểm nối.
 
-| `gid` | Lớp | Khoảng hiện diện trong khúc | Ghi chú |
-|---:|---|---:|---|
-| 2 | Car | 16–24 | Kế thừa |
-| 9 | Pedestrian | 16–24 | Kế thừa |
-| 10 | Car | 16–24 | Kế thừa |
-| 13 | Pedestrian | 16–24 | Kế thừa |
-| 16 | Car | 16–24 | Kế thừa |
-| 17 | Pedestrian | 16–24 | Kế thừa |
-| 19 | Pedestrian | 16–24 | Kế thừa |
-| 20 | Pedestrian | 17–24 | Tôi cấp; STT 5 trong `SO_ID.csv` |
-| 21 | Car | 18–24 | Tôi cấp; STT 5 trong `SO_ID.csv` |
-| 22 | Pedestrian | 18–20 | Tôi cấp; STT 5 trong `SO_ID.csv` |
-| 15 | Pedestrian | 22–24 | Tôi cấp; STT 5 trong `SO_ID.csv` |
-| 23 | Car | frame 19 | Shape một frame; tôi cấp, STT 5 trong `SO_ID.csv` |
+Bảng đối chiếu ghi **7 cặp vật** tại frame 16, gồm Car `gid` 2, 16 và 10; Pedestrian `gid` 19, 9, 13 và 17. Cả 7 cặp có giá trị sai lệch bằng 0 trong bảng. Đây là kết quả đối chiếu trên bản dữ liệu được tổng hợp, không phải thống kê số lỗi cá nhân tôi phát hiện hoặc sửa. [Đối chiếu frame gối](../../DOI_CHIEU_FRAME_GOI.csv)
 
-Ở frame 16, các ID được đối chiếu giữa hai khúc gồm `gid` 2 và 16 (Car), 9, 17, 19 và 13 (Pedestrian), cùng `gid` 10 (Car). Tệp P2 trước khi thống nhất ID có 11 Track và 1 Shape nhưng chưa có `gid` chuẩn trong các đối tượng; tệp sau xử lý ghi ID trong thuộc tính. Trường `source` trong snapshot P2 trước xử lý là `auto`, còn ở bản sau xử lý là `manual`; hai tệp thể hiện hai trạng thái khác nhau. [P2 trước thống nhất](../../nop_bai/p2/goc/5.json) · [P2 sau xử lý](../../nop_bai/p2/5.json) · [Sổ ID](../../SO_ID.csv)
+### Phase 2 — tracking và `gid`
 
-### Kiểm hướng, kích thước và kiểm chéo
+| Bộ dữ liệu khúc 16–24 | Kết quả tổng hợp |
+|---|---:|
+| P2 trước khi thống nhất ID | 11 Track, 1 Shape |
+| P2 sau QC | 11 Track, 1 Shape |
+| P1 tái dựng sau tracking | 85 Shape |
 
-Theo vai trò, tôi rà độ khít của khối, vị trí đáy, hướng và độ ổn định kích thước qua các frame. Tôi kiểm chéo khúc 0–3 của Đăng ở hai phase, đồng thời sửa khúc 16–24 theo góp ý của Hưng. Tại frame gối 16, việc đối chiếu lớp và `gid` giúp duy trì liên tục giữa hai khúc.
+Tại frame 16, tôi nhận các `gid` tiếp nối từ khúc trước, sau đó duy trì Track trong phần frame phụ trách. Theo bản P2 cá nhân, 11 Track trong khúc mang `gid` 2, 9, 10, 13, 15, 16, 17, 19, 20, 21 và 22; ngoài ra có một Shape mang `gid` 23 tại frame 19. Sổ ID ghi STT 5 là người cấp các mã 15, 20, 21, 22 và 23. [Sổ ID](../../SO_ID.csv) · [P2 theo khúc](../../nop_bai/p2/5.json)
 
-Biên bản nhóm còn ghi các cảnh báo về số điểm LiDAR, khoảng cách và kích thước cần xác nhận trực quan. Đây là thống kê toàn chuỗi, không phải số lỗi riêng do tôi phát hiện hoặc sửa. Không tự kết luận một khối sai chỉ từ số điểm thấp; cần xem ảnh, point cloud và các frame liền kề trước khi quyết định chỉnh.
+Ở mức toàn nhóm, bản P2 hiện có **23 Track và 232 lượt cuboid**; báo cáo nhóm ghi nhận **0 bất đồng tại các frame gối** sau khi xử lý. Lần ghép P2 đầu từng có 56 lỗi thiếu `gid`. Đây là số liệu của toàn nhóm, không phải số lỗi riêng của khúc tôi hoặc số lỗi do cá nhân tôi sửa. [Báo cáo nhóm](group_report.md)
+
+### Rà hướng và kích thước
+
+Phần việc chuyên môn của tôi là kiểm tra cuboid có ôm sát vật, đáy có phù hợp mặt đường, hướng có nhất quán và kích thước có ổn định qua các frame hay không. Báo cáo nhóm và biên bản kiểm tra nêu một số trường hợp cần chú ý, gồm ít điểm nằm trong khối ở gid 9 (frame 4 và 9), gid 16 (frame 17) và gid 19 (frame 19), cùng biến thiên tâm ở frame 6–7. Đây là các phát hiện trong rà soát chung; hồ sơ không tách riêng trường hợp nào do cá nhân tôi phát hiện hoặc đã sửa. Khi chưa đủ căn cứ từ ảnh và point cloud, tôi không xem cảnh báo tự động là kết luận lỗi và không tự ý thay đổi hình học.
 
 ## 4. Bằng chứng
 
-- Phân công: [TEAM.md](../../TEAM.md)
-- P1 khúc 16–24: [bản hiện tại](../../nop_bai/p1/5.json) · [snapshot trong `goc/`](../../nop_bai/p1/goc/5.json)
-- P2 khúc 16–24: [trước thống nhất ID](../../nop_bai/p2/goc/5.json) · [sau xử lý](../../nop_bai/p2/5.json)
-- Sổ cấp ID: [SO_ID.csv](../../SO_ID.csv)
-- Kiểm chéo và cảnh báo toàn chuỗi: [KIEM_CHEO.md](../../KIEM_CHEO.md)
-- Quyết định và tổng hợp nhóm: [QUYET_DINH.md](../../QUYET_DINH.md) · [group_report.md](group_report.md)
+- Phân công và vai trò: [TEAM.md](../../TEAM.md)
+- P2 trước thống nhất ID: [nop_bai/p2/goc/5.json](../../nop_bai/p2/goc/5.json)
+- P2 sau QC theo khúc 16–24: [nop_bai/p2/5.json](../../nop_bai/p2/5.json)
+- P1 tái dựng theo khúc 16–24: [nop_bai/p1/5.json](../../nop_bai/p1/5.json)
+- Snapshot P1 trong `goc/`: [nop_bai/p1/goc/5.json](../../nop_bai/p1/goc/5.json)
+- Nguồn gốc và giới hạn của snapshot P1: [nop_bai/p1/NGUON_GOC.md](../../nop_bai/p1/NGUON_GOC.md)
+- Sổ ID: [SO_ID.csv](../../SO_ID.csv)
+- Đối chiếu frame gối: [DOI_CHIEU_FRAME_GOI.csv](../../DOI_CHIEU_FRAME_GOI.csv)
+- Biên bản kiểm chéo: [KIEM_CHEO.md](../../KIEM_CHEO.md)
+- Báo cáo tổng hợp: [group_report.md](group_report.md)
 
-## 5. Tự đánh giá và giới hạn
+## 5. Tự đánh giá và bài học rút ra
 
-Phần việc chính của tôi là gán và rà khúc 16–24, kiểm hướng/kích thước, kiểm chéo khúc của Đăng, phối hợp đối chiếu tại frame 16 và ghi các `gid` mới vào sổ ID. Các khúc có frame gối, nên không cộng số Shape hoặc Track từng người để suy ra số vật duy nhất của toàn chuỗi.
+Phần việc của tôi tập trung vào kiểm tra hướng, kích thước và độ khít; đồng thời giữ liên tục `gid` ở frame gối 16 và trong Track của khúc 16–24. Bài học chính là cần ghi rõ frame mốc và khoảng hiện diện trước khi chỉnh hướng, kiểm tra lại hình học sau khi đồng bộ, và đối chiếu sổ ID với nhãn thực tế trước khi bàn giao.
 
-P1 trong `goc/` là snapshot tái dựng sau tracking, không thay thế bản gốc lịch sử trước kiểm chéo. Bản P2 `goc/5.json` cũng là snapshot trước khi chuẩn hóa `gid`; các thống kê và ID nêu trên mô tả những tệp đang lưu, không phải phép đo độc lập độ chính xác cá nhân. Báo cáo không quy các cảnh báo toàn nhóm thành số lỗi riêng của tôi khi chưa có bảng tách theo người và frame.
-
-Bài học rút ra là cần ghi rõ frame nhận/bàn giao ID, kiểm tra sổ `SO_ID.csv` cùng dữ liệu P2 tại frame gối, và rà hình học qua nhiều frame trước khi sửa hướng hoặc kích thước. Khi bằng chứng chưa đủ, cần ghi rõ phần còn chờ kiểm tra thay vì suy diễn kết quả.
+Nếu thực hiện lại, tôi sẽ ghi cụ thể từng phát hiện kiểm chéo theo frame, vật, vấn đề và trạng thái sửa; đồng thời lưu bản gốc Phase 1 trước tracking. Khi chỉ có cảnh báo hoặc số liệu tổng hợp mà chưa đủ bằng chứng trực quan, cần ghi rõ giới hạn đó thay vì khẳng định đã xác nhận hoặc đã sửa lỗi.
