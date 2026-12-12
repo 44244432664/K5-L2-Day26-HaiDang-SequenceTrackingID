@@ -20,8 +20,6 @@ Theo [TEAM.md](../../TEAM.md), tôi phụ trách khúc frame 7–11 ở cả hai
 - Trong Phase 2, nhận `gid` ở frame 7 từ Linh trước khi cấp số mới, nối Track trong khúc và bàn giao `gid` ở frame 11 cho Hưng; cùng trưởng nhóm xử lý các lỗi ID trong file bất đồng Phase 2.
 - Điều phối chuỗi cấp số theo thứ tự Đăng → Linh → Quân → Hưng → Thái: dùng số nguyên dương liên tiếp, kế thừa ID ở frame gối trước khi cấp tiếp, ghi đúng STT người cấp; rà không trùng số giữa hai vật, không đổi lớp và không sót `gid`, kể cả cuboid chỉ xuất hiện một frame.
 
-Nhóm dùng chung một tài khoản CVAT. Theo phân công, tôi giữ sổ ID và phụ trách kiểm tra thông tin `gid`; một số thao tác kỹ thuật như xuất file, ghép, rà nhãn và tổng hợp số liệu. Phần hỗ trợ này không được tính thành thao tác gán nhãn thủ công của tôi.
-
 ## 3. Công việc và kết quả
 
 ### Hiệu chỉnh frame 0 và frame 12
