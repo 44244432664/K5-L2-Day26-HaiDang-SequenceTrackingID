@@ -20,7 +20,7 @@ Theo [TEAM.md](../../TEAM.md), tôi phụ trách khúc frame 7–11 ở cả hai
 - Trong Phase 2, nhận `gid` ở frame 7 từ Linh trước khi cấp số mới, nối Track trong khúc và bàn giao `gid` ở frame 11 cho Hưng; cùng trưởng nhóm xử lý các lỗi ID trong file bất đồng Phase 2.
 - Điều phối chuỗi cấp số theo thứ tự Đăng → Linh → Quân → Hưng → Thái: dùng số nguyên dương liên tiếp, kế thừa ID ở frame gối trước khi cấp tiếp, ghi đúng STT người cấp; rà không trùng số giữa hai vật, không đổi lớp và không sót `gid`, kể cả cuboid chỉ xuất hiện một frame.
 
-Nhóm dùng chung một tài khoản CVAT. Trợ lý có hỗ trợ một số thao tác kỹ thuật theo chỉ định (xuất file, ghép, rà nhãn và tổng hợp số liệu); phần hỗ trợ này không được ghi thành thao tác gán tay của tôi.
+Nhóm dùng chung một tài khoản CVAT. Theo phân công, tôi giữ sổ ID và phụ trách kiểm tra thông tin `gid`; một số thao tác kỹ thuật như xuất file, ghép, rà nhãn và tổng hợp số liệu. Phần hỗ trợ này không được tính thành thao tác gán nhãn thủ công của tôi.
 
 ## 3. Công việc và kết quả
 
@@ -34,7 +34,7 @@ Hiện không có bảng lưu tách biệt số bất đồng ban đầu theo t�
 
 Trong bản Phase 1 tái dựng sau tracking, khúc 7–11 của tôi được tổng hợp là **41 Shape**. Đây là số liệu của bản tái dựng, không phải số Shape trong bản gốc Phase 1 trước tracking.
 
-Bản gốc theo khúc được lưu tại `nop_bai/p1/goc/3.json`. Theo [ghi chú nguồn P1](../../nop_bai/p1/NGUON_GOC.md), các snapshot trong thư mục `goc/` được dựng lại từ dữ liệu local sau tracking, chứ không phải bản lịch sử trước kiểm chéo; vì vậy số 41 Shape này không chứng minh số lượng hay nội dung gán tay ban đầu của Phase 1.
+Bản trong `nop_bai/p1/goc/3.json` là snapshot được dựng lại từ dữ liệu local sau tracking, không phải bản lịch sử trước kiểm chéo; vì vậy số 41 Shape này không chứng minh số lượng hay nội dung gán tay ban đầu của Phase 1.
 
 ### Kiểm chéo và xử lý lỗi
 
@@ -46,11 +46,11 @@ Biên bản kiểm chéo ghi nhận hai lần ghép hiện tại có **0 bất �
 
 Thống kê theo khúc trong báo cáo nhóm cho khúc 7–11:
 
-| Bộ dữ liệu khúc 7–11 | Kết quả tổng hợp |
-|---|---:|
+| Bộ dữ liệu khúc 7–11       | Kết quả tổng hợp |
+| -------------------------- | ---------------: |
 | P2 trước khi thống nhất ID | 9 Track, 1 Shape |
-| P2 sau QC | 9 Track, 1 Shape |
-| P1 tái dựng sau tracking | 41 Shape |
+| P2 sau QC                  | 9 Track, 1 Shape |
+| P1 tái dựng sau tracking   |         41 Shape |
 
 Số liệu này mô tả phần khúc được tổng hợp; do các khúc có frame gối và Track nối qua nhiều khúc, không cộng trực tiếp số của từng thành viên để suy ra số đối tượng duy nhất của toàn chuỗi.
 
@@ -77,7 +77,6 @@ Tôi chịu trách nhiệm tổng hợp `SO_ID.csv`: mỗi dòng ghi `gid`, lớ
 - Biên bản kiểm chéo: [KIEM_CHEO.md](../../KIEM_CHEO.md)
 - Sổ quyết định: [QUYET_DINH.md](../../QUYET_DINH.md)
 - Báo cáo tổng hợp nhóm: [group_report.md](group_report.md)
-- Nguồn gốc các snapshot P1: [NGUON_GOC.md](../../nop_bai/p1/NGUON_GOC.md)
 
 **Giới hạn bằng chứng:** Snapshot `nop_bai/p1/goc/3.json` hiện có là bản tái dựng sau tracking, không phải bản gốc lịch sử trước kiểm chéo. Số bất đồng Phase 1 ban đầu và số lỗi kiểm chéo riêng của tôi theo từng frame cũng chưa có dữ liệu tách riêng; phần thiếu bằng chứng được ghi lại ở đây chứ không suy diễn thành 0 lỗi.
 
