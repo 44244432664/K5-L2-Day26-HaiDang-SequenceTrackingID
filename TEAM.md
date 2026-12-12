@@ -10,13 +10,13 @@
 
 Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nhân `1.json`, `2.json`... và khúc frame theo [PHOI_HOP.md](PHOI_HOP.md).
 
-| STT | Họ tên           | MSSV        | Email                 | Khúc (frame) | Vai trò                    |
-| --: | ---------------- | ----------- | --------------------- | ------------ | -------------------------- |
-|   1 | Nguyễn Hải Đăng  | 2A202603190 | haidang453@gmail.com  | 0–3          | Trưởng nhóm                |
-|   2 | Cao Quang Linh   | 2A202603050 | Chưa cung cấp         | 3–7          | Giữ guideline              |
-|   3 | Đặng Minh Quân   | 2A202603171 | Chưa cung cấp         | 7–11         | Giữ sổ ID                  |
-|   4 | Nguyễn Tuấn Hưng | 2A202603199 | hungnn91296@gmail.com | 11–16        | QC, kiêm viết báo cáo nhóm |
-|   5 | Đặng Quốc Thái   | 2A202603166 | Chưa cung cấp         | 16–24        | Kiểm hướng và kích thước   |
+| STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
+| --: | ------ | ---- | ----- | ------------ | ------- |
+|   1 | Nguyễn Hải Đăng | 2A202603190 | haidang453@gmail.com | 0–3 | Trưởng nhóm |
+|   2 | Cao Quang Linh | 2A202603050 | caolinhcao12345@gmail.com | 3–7 | Giữ guideline |
+|   3 | Đặng Minh Quân | 2A202603171 | minhquandl13@gmail.com | 7–11 | Giữ sổ ID |
+|   4 | Nguyễn Tuấn Hưng | 2A202603199 | hungnn91296@gmail.com | 11–16 | QC, kiêm viết báo cáo nhóm |
+|   5 | Đặng Quốc Thái | 2A202603166 | quocthai290103@gmail.com | 16–24 | Kiểm hướng và kích thước |
 
 _(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)_
 
@@ -25,7 +25,7 @@ _(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khú
 Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
 
 ```text
-report/team/<MSSV>_<HoTen>.md
+report/team/2A202603050_CaoQuangLinh.md
 ```
 
 Ví dụ: `report/team/20241234_NguyenVanAn.md`.
