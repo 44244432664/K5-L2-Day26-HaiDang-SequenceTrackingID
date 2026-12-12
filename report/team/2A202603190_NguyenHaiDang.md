@@ -71,9 +71,7 @@ TEAM.md phân công nhóm cùng hiệu chỉnh frame 0 và frame 12, đồng th�
 ## 4. Bằng chứng
 
 - Phân công: [TEAM.md](../../TEAM.md)
-- Nhật ký QC cá nhân: [docs/qc_nguyenhaidang.md](../../docs/qc_nguyenhaidang.md)
-- Chi tiết đồng bộ pedestrian: [docs/pedestrian_sync.md](../../docs/pedestrian_sync.md)
-- Kiểm tra đồng bộ task 53 → task 54: [docs/task53_to54_sync.md](../../docs/task53_to54_sync.md)
+- Chi tiết QC task 53 và việc đồng bộ sang task 54 được tóm tắt tại mục 3; nhật ký thao tác phụ trợ không nằm trong bộ nộp.
 - P2 gốc theo khúc 0–3: [nop_bai/p2/goc/1.json](../../nop_bai/p2/goc/1.json)
 - P2 sau QC theo khúc 0–3: [nop_bai/p2/1.json](../../nop_bai/p2/1.json)
 - P1 tái dựng theo khúc 0–3: [nop_bai/p1/1.json](../../nop_bai/p1/1.json)

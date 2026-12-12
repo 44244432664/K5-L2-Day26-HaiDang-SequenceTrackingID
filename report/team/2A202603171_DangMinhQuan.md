@@ -34,7 +34,7 @@ Hiện không có bảng lưu tách biệt số bất đồng ban đầu theo t�
 
 Trong bản Phase 1 tái dựng sau tracking, khúc 7–11 của tôi được tổng hợp là **41 Shape**. Đây là số liệu của bản tái dựng, không phải số Shape trong bản gốc Phase 1 trước tracking.
 
-Bản gốc theo khúc được lưu tại `nop_bai/p1/goc/3.json`. Theo [ghi chú nguồn P1](../../nop_bai/p1/NGUON_GOC.md), các snapshot trong thư mục `goc/` được dựng lại từ dữ liệu local sau tracking, chứ không phải bản lịch sử trước kiểm chéo; vì vậy số 41 Shape này không chứng minh số lượng hay nội dung gán tay ban đầu của Phase 1.
+Bản trong `nop_bai/p1/goc/3.json` là snapshot được dựng lại từ dữ liệu local sau tracking, không phải bản lịch sử trước kiểm chéo; vì vậy số 41 Shape này không chứng minh số lượng hay nội dung gán tay ban đầu của Phase 1.
 
 ### Kiểm chéo và xử lý lỗi
 
@@ -77,7 +77,6 @@ Tôi chịu trách nhiệm tổng hợp `SO_ID.csv`: mỗi dòng ghi `gid`, lớ
 - Biên bản kiểm chéo: [KIEM_CHEO.md](../../KIEM_CHEO.md)
 - Sổ quyết định: [QUYET_DINH.md](../../QUYET_DINH.md)
 - Báo cáo tổng hợp nhóm: [group_report.md](group_report.md)
-- Nguồn gốc các snapshot P1: [NGUON_GOC.md](../../nop_bai/p1/NGUON_GOC.md)
 
 **Giới hạn bằng chứng:** Snapshot `nop_bai/p1/goc/3.json` hiện có là bản tái dựng sau tracking, không phải bản gốc lịch sử trước kiểm chéo. Số bất đồng Phase 1 ban đầu và số lỗi kiểm chéo riêng của tôi theo từng frame cũng chưa có dữ liệu tách riêng; phần thiếu bằng chứng được ghi lại ở đây chứ không suy diễn thành 0 lỗi.
 
