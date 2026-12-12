@@ -1,0 +1,25 @@
+﻿gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,Tam tai frame 0: x=15.68 y=6.10 z=-0.98; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,14,1
+2,Car,Tam tai frame 0: x=23.67 y=6.10 z=-0.87; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,24,1
+3,Pedestrian,Tam tai frame 0: x=11.92 y=-5.03 z=-0.69; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,9,1
+4,Pedestrian,Tam tai frame 0: x=11.74 y=-5.99 z=-0.65; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,9,1
+5,Pedestrian,Tam tai frame 0: x=11.39 y=-8.23 z=-0.56; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,5,1
+6,Pedestrian,Tam tai frame 0: x=11.94 y=-6.92 z=-0.63; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,4,1
+7,Cyclist,Tam tai frame 0: x=29.63 y=4.12 z=-0.62; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,14,1
+8,Car,Tam tai frame 0: x=31.88 y=6.27 z=-1.06; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,5,1
+9,Pedestrian,Tam tai frame 0: x=19.64 y=-9.16 z=-0.50; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,24,1
+10,Car,Tam tai frame 0: x=40.42 y=3.30 z=-0.48; noi hinh hoc chinh xac tai frame goi; can ra truc quan,0,24,1
+11,Car,Tam tai frame 2: x=39.64 y=5.94 z=-1.15; noi hinh hoc chinh xac tai frame goi; can ra truc quan,2,2,1
+12,Car,Tam tai frame 4: x=39.77 y=5.89 z=-0.88; noi hinh hoc chinh xac tai frame goi; can ra truc quan,4,7,2
+13,Cyclist,Tam tai frame 4: x=34.59 y=-3.81 z=-0.65; noi hinh hoc chinh xac tai frame goi; can ra truc quan,4,6,2
+14,Pedestrian,Tam tai frame 4: x=13.28 y=-7.60 z=-0.50; noi hinh hoc chinh xac tai frame goi; can ra truc quan,4,6,2
+15,Pedestrian,Tam tai frame 7: x=33.68 y=-3.80 z=-0.77; noi hinh hoc chinh xac tai frame goi; can ra truc quan,7,24,2
+16,Car,Tam tai frame 8: x=31.81 y=6.18 z=-1.01; noi hinh hoc chinh xac tai frame goi; can ra truc quan,8,24,3
+17,Pedestrian,Tam tai frame 13: x=32.05 y=-4.61 z=-0.79; noi hinh hoc chinh xac tai frame goi; can ra truc quan,13,24,4
+18,Car,Tam tai frame 15: x=19.76 y=7.67 z=-0.05; noi hinh hoc chinh xac tai frame goi; can ra truc quan,15,15,4
+19,Pedestrian,Tam tai frame 16: x=49.77 y=-5.81 z=0.63; noi hinh hoc chinh xac tai frame goi; can ra truc quan,16,24,4
+20,Pedestrian,Tam tai frame 17: x=30.24 y=-3.95 z=0.78; noi hinh hoc chinh xac tai frame goi; can ra truc quan,17,24,5
+21,Car,Tam tai frame 18: x=39.22 y=6.36 z=0.78; noi hinh hoc chinh xac tai frame goi; can ra truc quan,18,24,5
+22,Pedestrian,Tam tai frame 18: x=49.19 y=-6.44 z=1.06; noi hinh hoc chinh xac tai frame goi; can ra truc quan,18,20,5
+23,Car,Tam tai frame 19: x=42.42 y=-1.59 z=1.06; noi hinh hoc chinh xac tai frame goi; can ra truc quan,19,19,5
+24,Pedestrian,Tam tai frame 22: x=45.13 y=8.15 z=1.57; noi hinh hoc chinh xac tai frame goi; can ra truc quan,22,24,5
