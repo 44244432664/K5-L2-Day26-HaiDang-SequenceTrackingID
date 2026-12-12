@@ -7,7 +7,7 @@ Bộ nộp hiện tại nằm trong `nop_bai/p1/` và `nop_bai/p2/`. Phase 1 tá
 
 ## Kết quả phối hợp
 
-Nhóm có 5 thành viên, dùng 5 khúc gối tại frame 3, 7, 11 và 16. Lần ghép P2 đầu có 56 lỗi thiếu gid. Trợ lý đã nối 33 cặp cùng lớp và trùng hình học tại frame gối, cho 24 ID từ 57 đối tượng cá nhân. Bất đồng P1 ở mốc ban đầu chưa xác định được.
+Năm khúc của nhóm gặp nhau ở frame 3, 7, 11 và 16. Lần ghép P2 đầu báo 56 lỗi thiếu gid. Trong lần xử lý đó, trợ lý đối chiếu 57 đối tượng của năm khúc, nối 33 cặp trùng lớp và hình học tại frame gối. Kết quả của lần ghép này là 24 ID. Bất đồng P1 ở mốc ban đầu chưa xác định được.
 
 Theo báo cáo cá nhân, Linh, Quân, Hưng và Thái đã gán độc lập frame 0, 12, cùng nhóm thống nhất cách gán và thực hiện phần việc trong khúc phụ trách. Vòng kiểm chéo là Đăng → Linh → Quân → Hưng → Thái → Đăng; các thành viên sửa theo góp ý và đối chiếu frame gối với người liền kề. Đăng hoàn tất QC task 53 trên chuỗi 0–24, chốt hướng/khoảng hiện diện của pedestrian và điều phối sao chép bản đã QC sang task 54. Đây là giai đoạn trước bản P2 job 99 hiện tại.
 
@@ -28,6 +28,16 @@ Các số liệu trong bảng lấy từ năm báo cáo cá nhân và bản xu�
 - **Đặng Minh Quân:** Giữ sổ ID, gán Shape khúc 7–11; kiểm chéo khúc Hưng, sửa theo góp ý từ Linh; đối chiếu Track/gid và nhận/bàn giao tại frame 7, 11, tổng hợp lớp, mô tả, frame đầu/cuối và người cấp.
 - **Nguyễn Tuấn Hưng:** QC, giữ KIEM_CHEO.md và tổng hợp báo cáo nhóm, gán Shape khúc 11–16; kiểm chéo khúc Thái, sửa theo góp ý từ Quân; nhận/bàn giao gid tại frame 11, 16 và rà Occluded/Outside.
 - **Đặng Quốc Thái:** Kiểm hướng, kích thước và độ khít, gán Shape khúc 16–24; kiểm chéo khúc Đăng, sửa theo góp ý từ Hưng; nhận gid tại frame 16, nối Track đến frame 24 và rà đáy khối, kích thước ổn định.
+
+## Phân công rà soát trước khi nộp
+
+| Người phụ trách | Việc cần rà | Kết quả cần ghi |
+|---|---|---|
+| Nguyễn Hải Đăng — trưởng nhóm | Đối chiếu bản task 53 đã QC với biên nhận đồng bộ sang task 54. Chốt cách xử lý các điểm còn mở sau khi nhận kết quả của nhóm. | Ghi phiên bản dùng để nộp và các mục còn chờ xác nhận, gồm cách tính bản P1 tái dựng. |
+| Cao Quang Linh — giữ guideline | Cùng Quân đối chiếu ca người đi bộ ở frame 6–7. Linh phụ trách căn cứ phân lớp trên ảnh và đám mây điểm. | Ghi frame, vật, quy tắc phân lớp và lý do chốt vào `QUYET_DINH.md`. |
+| Đặng Minh Quân — giữ sổ ID | Đối chiếu cùng vật ở hai phía của các frame gối 3, 7, 11 và 16 với `SO_ID.csv`. Với ca Linh rà ở frame 6–7, kiểm tra mã tiếp tục sang khúc 7–11. | Ghi các mã khớp, mã cần sửa và khúc liên quan để người giữ khúc xác nhận. |
+| Đặng Quốc Thái — kiểm hướng và kích thước | Xem lại bốn lượt còn ít điểm: gid 9 ở frame 4 và 9, gid 16 ở frame 17, gid 19 ở frame 19. So ảnh, điểm trong khối và hình học ở frame liền kề. | Gửi Hưng nhận xét theo từng lượt, nêu rõ có cần chỉnh hướng, kích thước hoặc vị trí hay còn thiếu căn cứ. |
+| Nguyễn Tuấn Hưng — QC và báo cáo nhóm | Tổng hợp các lượt kiểm chéo vào `KIEM_CHEO.md`, chuyển từng lỗi cho người giữ khúc và đối chiếu lại sau sửa. | Ghi người kiểm, frame, vật, lỗi và trạng thái. Cập nhật báo cáo nhóm theo kết quả đã xác nhận. |
 
 ## Ba ca cần giải thích
 

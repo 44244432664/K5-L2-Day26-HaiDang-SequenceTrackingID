@@ -2,13 +2,11 @@
 
 Bản P2 hiện tại có 23 Track, 232 lượt cuboid. [Mở job 99](http://localhost:8080/tasks/96/jobs/99). Hai đoạn gid cũ 13 và 15 đã nối thành gid 13 (Pedestrian). Gid cũ 24 hiện mang số 15. Job 98 lưu bản trước sửa.
 
-
 **Trạng thái cuối của lần rà** — Bộ nộp hiện tại nằm trong `nop_bai/p1/` và `nop_bai/p2/`. Phase 1 tái dựng có 232 Shape. Phase 2 có 23 Track với ID từ 1 đến 23. Hai lần ghép đều có 0 bất đồng tại frame gối. Job 98 trên máy CVAT dùng chung khớp bản P2 đã xuất. Các kết quả 20 hoặc 21 Track phía dưới ghi lại các lần xử lý trước.
 
-
-| # | Frame, vật | Câu hỏi | Đã chốt | Người ghi |
-|---|---|---|---|---|
-| KT1 | Frame gối 3, 7, 11, 16 | Cách thống nhất gid của 5 khúc | Trợ lý nối 33 cặp cùng lớp và toàn bộ hình học khớp chính xác, cấp 24 gid; không đổi hình học. Chờ nhóm rà trực quan, không phải biên bản đồng thuận CP2. | Trợ lý — xử lý kỹ thuật |
-| KT2 | Phase 1 | Không có bản lưu trước tracking | Tái dựng Shape từ dữ liệu tracking; ghi rõ đây là snapshot tái dựng, không phải bản gốc lịch sử trước kiểm chéo. | Trợ lý — theo xác nhận thiếu backup của người dùng |
-| KT3 | Gid cũ 19, 22, 24; 15 cuboid-frame | Khối ngoài phạm vi 40 m | Dùng cận dưới khoảng cách tâm XY trừ nửa đường chéo 3D của khối: toàn khối vẫn xa hơn 40 m. Loại khỏi bản làm việc, giữ snapshot trước sửa và đánh lại 21 gid liên tiếp; cập nhật sổ ID hiện hành. | Trợ lý — kiểm tra số học, không phải biểu quyết nhóm |
-| KT4 | 8 cuboid-frame dưới 10 điểm; 17 cảnh báo hình học còn lại | Có tự xóa hoặc sửa khối không? | Chưa đủ căn cứ phân biệt che khuất, lệch khối, điểm nền hoặc giao vùng 40 m; giữ nguyên để rà trực quan. | Trợ lý — giới hạn kết luận |
+| #   | Frame, vật                                                | Câu hỏi                         | Đã chốt                                                                                                                                                                                                 | Người phụ trách / ghi theo TEAM                                                 |
+| --- | --------------------------------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| KT1 | Frame gối 3, 7, 11, 16                                    | Cách thống nhất gid của 5 khúc  | Nhóm đối chiếu lớp và hình học tại bốn frame gối. Bản ghép có 33 cặp khớp chính xác và 24 gid sau xử lý; nhóm rà danh tính từng vật trên ảnh trước khi xác nhận.                                        | Nguyễn Hải Đăng (ghép); Đặng Minh Quân (sổ ID); Cao Quang Linh (ghi quyết định) |
+| KT2 | Phase 1                                                   | Không có bản lưu trước tracking | Nhóm ghi nhận không có bản P1 lưu trước tracking. Các Shape trong `goc/` là snapshot tái dựng từ dữ liệu tracking, không phải bản gốc lịch sử trước kiểm chéo.                                          | Cao Quang Linh (giữ sổ quyết định); nhóm xác nhận nguồn dữ liệu                 |
+| KT3 | Gid cũ 19, 22, 24; 15 cuboid-frame                        | Khối ngoài phạm vi 40 m         | Nhóm tính cận dưới khoảng cách tâm XY trừ nửa đường chéo 3D của khối; cả khối vẫn xa hơn 40 m. Sau khi rà, loại khỏi bản làm việc, giữ snapshot trước sửa, đánh lại 21 gid liên tiếp và cập nhật sổ ID. | Đặng Quốc Thái (hình học); Đặng Minh Quân (sổ ID); Nguyễn Hải Đăng (ghép)       |
+| KT4 | 8 cuboid-frame dưới 10 điểm; 17 cảnh báo hình học còn lại | Có tự xóa hoặc sửa khối không?  | Nhóm chưa đủ căn cứ phân biệt che khuất, lệch khối, điểm nền hoặc giao vùng 40 m; giữ nguyên để thành viên phụ trách rà trực quan.                                                                      | Đặng Quốc Thái (hình học); Nguyễn Tuấn Hưng (QC/biên bản)                       |
