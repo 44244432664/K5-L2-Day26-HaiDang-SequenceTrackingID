@@ -2,6 +2,8 @@
 
 MSSV 2A202603171. STT 3. Khúc phụ trách 7–11. Vai trò theo TEAM.md là Giữ sổ ID.
 
+Email: minhquandl13@gmail.com.
+
 | Sản phẩm trong khúc | Kết quả |
 |---|---|
 | Bản chụp P2 trước khi thống nhất ID | 9 Track và 1 Shape |
@@ -10,4 +12,14 @@ MSSV 2A202603171. STT 3. Khúc phụ trách 7–11. Vai trò theo TEAM.md là Gi
 
 [Bản chụp P2](../../nop_bai/p2/goc/3.json) · [P2 sau QC](../../nop_bai/p2/3.json) · [P1 tái dựng](../../nop_bai/p1/3.json)
 
-Trợ lý tổng hợp các số liệu trên từ task của khúc 7–11. Nhóm dùng chung tài khoản CVAT. Thành viên cần bổ sung phần mình trực tiếp thực hiện, kết quả rà frame 0 và 12, một trường hợp kiểm chéo cụ thể và bài học cá nhân. Bản gốc P1 trước tracking chưa được lưu.
+## Đóng góp cá nhân
+
+Giữ sổ ID; đã gán độc lập frame 0, 12, cùng nhóm thống nhất và gán Shape khúc 7–11. Kiểm chéo khúc 11–16 của Nguyễn Tuấn Hưng; sửa khúc của mình theo góp ý từ Cao Quang Linh.
+
+Đối chiếu Track và gid, nhận gid tại frame 7 từ Cao Quang Linh và bàn giao tại frame 11 cho Nguyễn Tuấn Hưng; tổng hợp lớp, mô tả, frame đầu/cuối và người cấp trong sổ ID.
+
+## Bài học rút ra
+
+Phân biệt số ID hiển thị, ID Track máy chủ và gid chung của nhóm; đối chiếu sổ với nhãn thực tế trước bàn giao.
+
+Số liệu trong bảng được tổng hợp từ task của khúc phụ trách. Nhóm dùng chung tài khoản CVAT. Bản gốc P1 trước tracking chưa được lưu; P1 trong bảng là bản tái dựng sau tracking.

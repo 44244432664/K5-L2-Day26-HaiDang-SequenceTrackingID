@@ -2,6 +2,8 @@
 
 MSSV 2A202603199. STT 4. Khúc phụ trách 11–16. Vai trò theo TEAM.md là QC, kiêm viết báo cáo nhóm.
 
+Email: hungnn91296@gmail.com.
+
 | Sản phẩm trong khúc | Kết quả |
 |---|---|
 | Bản chụp P2 trước khi thống nhất ID | 8 Track và 2 Shape |
@@ -10,4 +12,14 @@ MSSV 2A202603199. STT 4. Khúc phụ trách 11–16. Vai trò theo TEAM.md là Q
 
 [Bản chụp P2](../../nop_bai/p2/goc/4.json) · [P2 sau QC](../../nop_bai/p2/4.json) · [P1 tái dựng](../../nop_bai/p1/4.json)
 
-Trợ lý tổng hợp các số liệu trên từ task của khúc 11–16. Nhóm dùng chung tài khoản CVAT. Thành viên cần bổ sung phần mình trực tiếp thực hiện, kết quả rà frame 0 và 12, một trường hợp kiểm chéo cụ thể và bài học cá nhân. Bản gốc P1 trước tracking chưa được lưu.
+## Đóng góp cá nhân
+
+QC, giữ KIEM_CHEO.md và tổng hợp báo cáo nhóm; đã gán độc lập frame 0, 12, cùng nhóm thống nhất và gán Shape khúc 11–16. Kiểm chéo khúc 16–24 của Đặng Quốc Thái; sửa khúc của mình theo góp ý từ Đặng Minh Quân.
+
+Nhận gid tại frame 11 từ Đặng Minh Quân, bàn giao tại frame 16 cho Đặng Quốc Thái; rà Occluded/Outside và tổng hợp lỗi, trạng thái sửa trong kiểm chéo.
+
+## Bài học rút ra
+
+Lưu số liệu bất đồng trước/sau từng phase; phân biệt QC nhãn với kiểm tra thao tác sao chép khi tổng hợp báo cáo.
+
+Số liệu trong bảng được tổng hợp từ task của khúc phụ trách. Nhóm dùng chung tài khoản CVAT. Bản gốc P1 trước tracking chưa được lưu; P1 trong bảng là bản tái dựng sau tracking.

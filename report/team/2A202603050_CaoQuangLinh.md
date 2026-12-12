@@ -2,6 +2,8 @@
 
 MSSV 2A202603050. STT 2. Khúc phụ trách 3–7. Vai trò theo TEAM.md là Giữ guideline.
 
+Email: caolinhcao12345@gmail.com.
+
 | Sản phẩm trong khúc | Kết quả |
 |---|---|
 | Bản chụp P2 trước khi thống nhất ID | 13 Track và 1 Shape |
@@ -10,4 +12,14 @@ MSSV 2A202603050. STT 2. Khúc phụ trách 3–7. Vai trò theo TEAM.md là Gi�
 
 [Bản chụp P2](../../nop_bai/p2/goc/2.json) · [P2 sau QC](../../nop_bai/p2/2.json) · [P1 tái dựng](../../nop_bai/p1/2.json)
 
-Trợ lý tổng hợp các số liệu trên từ task của khúc 3–7. Nhóm dùng chung tài khoản CVAT. Thành viên cần bổ sung phần mình trực tiếp thực hiện, kết quả rà frame 0 và 12, một trường hợp kiểm chéo cụ thể và bài học cá nhân. Bản gốc P1 trước tracking chưa được lưu.
+## Đóng góp cá nhân
+
+Giữ guideline và sổ quyết định; đã gán độc lập frame 0, 12, cùng nhóm thống nhất và gán Shape khúc 3–7. Kiểm chéo khúc 7–11 của Đặng Minh Quân; sửa khúc của mình theo góp ý từ Nguyễn Hải Đăng.
+
+Đối chiếu vật ở frame gối 3 với Nguyễn Hải Đăng và frame 7 với Đặng Minh Quân; nhận gid tại frame 3 và bàn giao tại frame 7.
+
+## Bài học rút ra
+
+Quy ước bổ sung cần gắn với frame, vật, cách chốt và lý do trong QUYET_DINH.md.
+
+Số liệu trong bảng được tổng hợp từ task của khúc phụ trách. Nhóm dùng chung tài khoản CVAT. Bản gốc P1 trước tracking chưa được lưu; P1 trong bảng là bản tái dựng sau tracking.
