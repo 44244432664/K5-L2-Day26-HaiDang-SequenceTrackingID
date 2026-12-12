@@ -1,5 +1,11 @@
 # Kết quả xử lý CP3–CP4
 
+**Trạng thái cuối của lần rà** — Bộ nộp hiện tại nằm trong `nop_bai/p1/` và `nop_bai/p2/`. Phase 1 tái dựng có 232 Shape. Phase 2 có 24 Track với ID từ 1 đến 24. Hai lần ghép đều có 0 bất đồng tại frame gối. Job 98 trên máy CVAT dùng chung khớp bản P2 đã xuất. [Bàn giao hiện tại](BAN_GIAO_HIEN_TAI.md). Các kết quả 20 hoặc 21 Track phía dưới ghi lại các lần xử lý trước.
+
+**Bản hiện tại sau kiểm tra mép khối:** 216 Shape, 20 Track, 0 bất đồng ghép. Đã loại thêm gid 21 của bản 21 ID tại frame 19 (gid ban đầu 23). Mép gần nhất cách xe 40,155 m. Còn 7 tâm vượt ngưỡng có phần khối trong vùng, 9 Track biến thiên kích thước và 8 lượt dưới 10 điểm. Bốn job cá nhân đầu vẫn là 88–91. Thái dùng [job 96](http://localhost:8080/tasks/93/jobs/96), nhóm dùng [P1 tái dựng job 95](http://localhost:8080/tasks/92/jobs/95) và [P2 job 97](http://localhost:8080/tasks/94/jobs/97). Các số liệu 217 Shape / 21 Track bên dưới thuộc lần kiểm trước.
+
+**Bản ghi giai đoạn trước QC phạm vi.** Kết quả hiện tại sau loại 3 ID ngoài vùng: 217 Shape, 21 Track, 0 lỗi ghép; còn 17 cảnh báo hình học và 8 cuboid-frame dưới 10 điểm. Xem `BAN_GIAO_HIEN_TAI.md`; các link task bên dưới giữ bản trước QC để đối chiếu, không phải task làm tiếp mới nhất.
+
 ## Đã xử lý
 
 - Xác minh 5 task nguồn 66–70 trên CVAT vẫn khớp bản chụp P2 trong `goc/` trước khi xử lý.

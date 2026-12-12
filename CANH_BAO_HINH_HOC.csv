@@ -1,36 +1,17 @@
 ﻿gid,frame,loai,gia_tri,ghi_chu
-10,0,tam_cuboid_xa_hon_40m,40.558,Can ra pham vi tren point cloud; khong tu xoa
-10,1,tam_cuboid_xa_hon_40m,40.079,Can ra pham vi tren point cloud; khong tu xoa
-11,2,tam_cuboid_xa_hon_40m,40.082,Can ra pham vi tren point cloud; khong tu xoa
-12,4,tam_cuboid_xa_hon_40m,40.201,Can ra pham vi tren point cloud; khong tu xoa
-12,5,tam_cuboid_xa_hon_40m,40.368,Can ra pham vi tren point cloud; khong tu xoa
-12,6,tam_cuboid_xa_hon_40m,40.272,Can ra pham vi tren point cloud; khong tu xoa
-12,7,tam_cuboid_xa_hon_40m,40.179,Can ra pham vi tren point cloud; khong tu xoa
-19,16,tam_cuboid_xa_hon_40m,50.104,Can ra pham vi tren point cloud; khong tu xoa
-19,17,tam_cuboid_xa_hon_40m,49.71,Can ra pham vi tren point cloud; khong tu xoa
-19,18,tam_cuboid_xa_hon_40m,49.317,Can ra pham vi tren point cloud; khong tu xoa
-19,19,tam_cuboid_xa_hon_40m,49.048,Can ra pham vi tren point cloud; khong tu xoa
-19,20,tam_cuboid_xa_hon_40m,48.78,Can ra pham vi tren point cloud; khong tu xoa
-19,21,tam_cuboid_xa_hon_40m,48.512,Can ra pham vi tren point cloud; khong tu xoa
-19,22,tam_cuboid_xa_hon_40m,48.244,Can ra pham vi tren point cloud; khong tu xoa
-19,23,tam_cuboid_xa_hon_40m,47.976,Can ra pham vi tren point cloud; khong tu xoa
-19,24,tam_cuboid_xa_hon_40m,47.674,Can ra pham vi tren point cloud; khong tu xoa
-22,18,tam_cuboid_xa_hon_40m,49.607,Can ra pham vi tren point cloud; khong tu xoa
-22,19,tam_cuboid_xa_hon_40m,49.32,Can ra pham vi tren point cloud; khong tu xoa
-22,20,tam_cuboid_xa_hon_40m,49.035,Can ra pham vi tren point cloud; khong tu xoa
-23,19,tam_cuboid_xa_hon_40m,42.449,Can ra pham vi tren point cloud; khong tu xoa
-24,22,tam_cuboid_xa_hon_40m,45.855,Can ra pham vi tren point cloud; khong tu xoa
-24,23,tam_cuboid_xa_hon_40m,45.867,Can ra pham vi tren point cloud; khong tu xoa
-24,24,tam_cuboid_xa_hon_40m,45.848,Can ra pham vi tren point cloud; khong tu xoa
-14,4,kich_thuoc_thay_doi,"0.086,0.006,0.029",Do bien thien xyz; can ra theo guideline
-15,7,kich_thuoc_thay_doi,"0.317,0.111,0.217",Do bien thien xyz; can ra theo guideline
-17,13,kich_thuoc_thay_doi,"0.359,0.101,0.145",Do bien thien xyz; can ra theo guideline
-19,16,kich_thuoc_thay_doi,"0.160,0.165,0.183",Do bien thien xyz; can ra theo guideline
-20,17,kich_thuoc_thay_doi,"0.134,0.088,0.061",Do bien thien xyz; can ra theo guideline
-22,18,kich_thuoc_thay_doi,"0.116,0.064,0.074",Do bien thien xyz; can ra theo guideline
-24,22,kich_thuoc_thay_doi,"0.091,0.013,0.090",Do bien thien xyz; can ra theo guideline
-3,0,kich_thuoc_thay_doi,"0.382,0.159,0.213",Do bien thien xyz; can ra theo guideline
-4,0,kich_thuoc_thay_doi,"0.330,0.140,0.114",Do bien thien xyz; can ra theo guideline
-5,0,kich_thuoc_thay_doi,"0.259,0.100,0.189",Do bien thien xyz; can ra theo guideline
-6,0,kich_thuoc_thay_doi,"0.426,0.097,0.085",Do bien thien xyz; can ra theo guideline
-9,0,kich_thuoc_thay_doi,"0.417,0.236,0.252",Do bien thien xyz; can ra theo guideline
+10,0,tam_cuboid_xa_hon_40m,40.558,Tam ngoai 40m nhung chua ket luan toan bo khoi ngoai vung
+10,1,tam_cuboid_xa_hon_40m,40.079,Tam ngoai 40m nhung chua ket luan toan bo khoi ngoai vung
+11,2,tam_cuboid_xa_hon_40m,40.082,Tam ngoai 40m nhung chua ket luan toan bo khoi ngoai vung
+12,4,tam_cuboid_xa_hon_40m,40.201,Tam ngoai 40m nhung chua ket luan toan bo khoi ngoai vung
+12,5,tam_cuboid_xa_hon_40m,40.368,Tam ngoai 40m nhung chua ket luan toan bo khoi ngoai vung
+12,6,tam_cuboid_xa_hon_40m,40.272,Tam ngoai 40m nhung chua ket luan toan bo khoi ngoai vung
+12,7,tam_cuboid_xa_hon_40m,40.179,Tam ngoai 40m nhung chua ket luan toan bo khoi ngoai vung
+14,4,kich_thuoc_thay_doi,"0.086,0.006,0.029",Can ra theo lop; chua sua kich thuoc tu dong
+15,7,kich_thuoc_thay_doi,"0.317,0.111,0.217",Can ra theo lop; chua sua kich thuoc tu dong
+17,13,kich_thuoc_thay_doi,"0.359,0.101,0.145",Can ra theo lop; chua sua kich thuoc tu dong
+19,17,kich_thuoc_thay_doi,"0.134,0.088,0.061",Can ra theo lop; chua sua kich thuoc tu dong
+3,0,kich_thuoc_thay_doi,"0.382,0.159,0.213",Can ra theo lop; chua sua kich thuoc tu dong
+4,0,kich_thuoc_thay_doi,"0.330,0.140,0.114",Can ra theo lop; chua sua kich thuoc tu dong
+5,0,kich_thuoc_thay_doi,"0.259,0.100,0.189",Can ra theo lop; chua sua kich thuoc tu dong
+6,0,kich_thuoc_thay_doi,"0.426,0.097,0.085",Can ra theo lop; chua sua kich thuoc tu dong
+9,0,kich_thuoc_thay_doi,"0.417,0.236,0.252",Can ra theo lop; chua sua kich thuoc tu dong

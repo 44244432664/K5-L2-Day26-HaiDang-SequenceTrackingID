@@ -1,7 +1,6 @@
-# Nguồn gốc Phase 1 tái dựng
+# Nguồn gốc Phase 1
 
-Các tệp `1.json`–`5.json` và `nhom.json` trong thư mục này được tái dựng **sau khi nhóm đã làm tracking**, từ bản chụp `nop_bai/p2/goc/1.json`–`5.json`. Người dùng xác nhận không lưu riêng Phase 1.
+Bản P2 hiện tại có 23 Track, 232 lượt cuboid. [Mở job 99](http://localhost:8080/tasks/96/jobs/99). Hai đoạn gid cũ 13 và 15 đã nối thành gid 13 (Pedestrian). Gid cũ 24 hiện mang số 15. Job 98 lưu bản trước sửa.
 
-Quy trình: công cụ `tools/chot_du_lieu.py` khai triển Track thành cuboid Shape theo từng frame, dùng nội suy của `tools/ghep.py`, giữ lớp và hình học, lọc đúng khúc của 5 người và bỏ gid. Số Shape cá nhân: 41, 54, 41, 44, 85; bản ghép có 232 Shape sau khi loại phần gối trùng.
 
-Đây **không phải** bản gốc trước tracking/kiểm chéo và không chứng minh đã push đúng mốc Phase 1. Không tạo `goc/1.json`–`5.json` vì không có bản gốc lịch sử đó. Cần trao đổi với Coach về cách xử lý phần thiếu; không đánh dấu CP3 hoàn thành toàn bộ chỉ vì bản tái dựng ghép được.
+232 cuboid được tái dựng từ các Track và Shape sau tracking, theo khúc cá nhân. Chưa có năm tệp Phase 1 gốc trước tracking. Nhóm cần Coach xác nhận cách xử lý phần thiếu này. Hiệu chỉnh độc lập frame 0/12, kiểm chéo vòng tròn và đóng góp cá nhân vẫn cần xác nhận của người thực hiện.

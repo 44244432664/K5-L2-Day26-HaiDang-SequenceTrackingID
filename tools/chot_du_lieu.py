@@ -26,6 +26,8 @@ def write_csv(path, rows, fields):
 
 
 def main():
+    if (ROOT / "NHAT_KY_SUA_QC.json").exists():
+        raise RuntimeError("Da co ban sua QC. Khong chay lai tu goc/ vi se ghi de ket qua QC hien tai.")
     docs = [ghep.doc(ROOT / f"nop_bai/p2/goc/{i}.json") for i in range(1, 6)]
     hashes = {str(i): hashlib.sha256((ROOT / f"nop_bai/p2/goc/{i}.json").read_bytes()).hexdigest()
               for i in range(1, 6)}

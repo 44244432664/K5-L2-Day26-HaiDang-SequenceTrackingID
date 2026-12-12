@@ -1,0 +1,6 @@
+[FAIL] Thiếu nop_bai/p1/goc/1.json
+[FAIL] Thiếu nop_bai/p1/goc/2.json
+[FAIL] Thiếu nop_bai/p1/goc/3.json
+[FAIL] Thiếu nop_bai/p1/goc/4.json
+[FAIL] Thiếu nop_bai/p1/goc/5.json
+CHƯA ĐẠT Phase 1: 5 lỗi, 0 cảnh báo.

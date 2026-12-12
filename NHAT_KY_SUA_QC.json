@@ -1,0 +1,85 @@
+{
+  "snapshot": "C:\\Users\\linhc\\AppData\\Local\\Temp\\day26-before-range-fix-1udx0sgq",
+  "removed_original_gids": [
+    "19",
+    "22",
+    "24"
+  ],
+  "removed_cuboid_frames": 15,
+  "changes": [
+    {
+      "stt": 4,
+      "loai": "shapes",
+      "gid_cu": "19",
+      "hanh_dong": "loai_ngoai_40m"
+    },
+    {
+      "stt": 5,
+      "loai": "tracks",
+      "gid_cu": "19",
+      "hanh_dong": "loai_ngoai_40m"
+    },
+    {
+      "stt": 5,
+      "loai": "tracks",
+      "gid_cu": "22",
+      "hanh_dong": "loai_ngoai_40m"
+    },
+    {
+      "stt": 5,
+      "loai": "tracks",
+      "gid_cu": "24",
+      "hanh_dong": "loai_ngoai_40m"
+    }
+  ],
+  "gid_mapping": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "10": "10",
+    "11": "11",
+    "12": "12",
+    "13": "13",
+    "14": "14",
+    "15": "15",
+    "16": "16",
+    "17": "17",
+    "18": "18",
+    "20": "19",
+    "21": "20",
+    "23": "21"
+  },
+  "additional_qc": {
+    "original_gid": 23,
+    "previous_gid": 21,
+    "frame": 19,
+    "nearest_box_xy_m": 40.155,
+    "action": "removed",
+    "remaining_tracks": 20
+  },
+  "current_revision": {
+    "p2_task": 96,
+    "p2_job": 99,
+    "tracks": 23,
+    "cuboid_frames": 232,
+    "restored_original_gid": [
+      19,
+      22,
+      23,
+      24
+    ],
+    "range_decision": "Withdrawn: fixed coordinate origin is not per-frame ego position",
+    "merged_previous_gid": [
+      13,
+      15
+    ],
+    "class_after_merge": "Pedestrian",
+    "previous_gid_24_now": 15
+  }
+}

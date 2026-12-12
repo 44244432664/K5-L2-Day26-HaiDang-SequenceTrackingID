@@ -1,15 +1,23 @@
 # CP — Theo dõi tiến độ Day 26
 
+Bản P2 hiện tại có 23 Track, 232 lượt cuboid. [Mở job 99](http://localhost:8080/tasks/96/jobs/99). Hai đoạn gid cũ 13 và 15 đã nối thành gid 13 (Pedestrian). Gid cũ 24 hiện mang số 15. Job 98 lưu bản trước sửa.
+
+
+**Trạng thái cuối của lần rà** — Bộ nộp hiện tại nằm trong `nop_bai/p1/` và `nop_bai/p2/`. Phase 1 tái dựng có 232 Shape. Phase 2 có 23 Track với ID từ 1 đến 23. Hai lần ghép đều có 0 bất đồng tại frame gối. Job 98 trên máy CVAT dùng chung khớp bản P2 đã xuất. [Bàn giao hiện tại](BAN_GIAO_HIEN_TAI.md). Các kết quả 20 hoặc 21 Track phía dưới ghi lại các lần xử lý trước.
+
+
+**Bản hiện tại sau kiểm tra mép khối:** 216 Shape, 20 Track, 0 bất đồng ghép. Đã loại thêm gid 21 của bản 21 ID tại frame 19 (gid ban đầu 23). Mép gần nhất cách xe 40,155 m. Còn 7 tâm vượt ngưỡng có phần khối trong vùng, 9 Track biến thiên kích thước và 8 lượt dưới 10 điểm. Bốn job cá nhân đầu vẫn là 88–91. Thái dùng [job 96](http://localhost:8080/tasks/93/jobs/96), nhóm dùng [P1 tái dựng job 95](http://localhost:8080/tasks/92/jobs/95) và [P2 job 97](http://localhost:8080/tasks/94/jobs/97). Các số liệu 217 Shape / 21 Track bên dưới thuộc lần kiểm trước.
+
 Đổi `[ ]` thành `[x]` khi đã hoàn thành và kiểm tra được sản phẩm. Mốc phút tính từ lúc bắt đầu buổi lab, không phải giờ trong ngày.
 
 ## Hiện trạng khi đọc repo (12/12/2026)
 
 - [x] Đã đọc tài liệu yêu cầu và tạo checklist này.
 - Repo có backup đầu vào `cvat/d26_nhom_backup.zip`, hai script trong `tools/` và các mẫu báo cáo.
-- `TEAM.md` đã điền đủ 5 thành viên; đã tạo `QUYET_DINH.md`, `SO_ID.csv`, `KIEM_CHEO.md` ở gốc từ mẫu. Báo cáo chưa hoàn thiện.
+- `TEAM.md` có đủ 5 thành viên; bộ sổ có kết quả kỹ thuật. Đã soạn báo cáo nhóm và 5 hồ sơ cá nhân theo bằng chứng; còn chờ thành viên xác nhận nội dung thật.
 - `nop_bai/p1/` có 5 bản cá nhân và bản ghép **tái dựng**; thiếu 5 bản gốc lịch sử. `nop_bai/p2/` có 5 bản cá nhân đã điền gid, bản ghép và 5 bản chụp nguyên trạng trước sửa gid trong `goc/`.
 - Đã xác minh Docker hoạt động, CVAT 2.83.0 import thành công backup đề và repo là fork public đúng nguồn đề, có 5 tài khoản có quyền admin/write.
-- Theo lựa chọn của nhóm, dùng chung CVAT trên máy này, tài khoản `linhcao`. Task nguồn 66–70 giữ nguyên. Task P2 mới 78–82 có gid; bản ghép P2 task 83 và P1 tái dựng task 84. Đã cấp 24 gid cho 57 đối tượng dựa trên 33 cặp hình học khớp chính xác; ghép P1/P2 đều 0 bất đồng. Chưa rà xong 35 cảnh báo hình học.
+- CVAT dùng chung, tài khoản `linhcao`; task nguồn và task trước QC giữ nguyên. **Bản mới nhất:** P2 cá nhân task 85–89, P2 nhóm task 90, P1 tái dựng task 91. Sau loại 3 gid cũ chắc chắn ngoài 40 m: 217 Shape / 21 Track, 0 bất đồng ghép; còn 17 cảnh báo hình học và 8 cuboid-frame dưới 10 điểm. Xem `BAN_GIAO_HIEN_TAI.md`.
 
 ## Thông tin cần điền trước
 
@@ -20,8 +28,8 @@
 | Họ tên / MSSV của tôi | Cao Quang Linh / 2A202603050 |
 | STT / vai trò / khúc frame của tôi | 2 / Giữ guideline và sổ quyết định / 3–7 |
 | Giờ bắt đầu lab / hạn Coach công bố | Chưa điền |
-| Đang làm đến bước | CP3–CP4: đã xuất, thống nhất gid, ghép và import bản kiểm tra; chờ rà trực quan |
-| Vướng mắc hiện tại | Thiếu bản gốc lịch sử Phase 1; 35 cảnh báo hình học cần rà; chưa có kiểm chéo vòng tròn và báo cáo. Xem KET_QUA_CP3_CP4.md |
+| Đang làm đến bước | Đã đồng bộ 232 Shape và 24 Track vào nop_bai, kiểm tra khớp job 98 |
+| Vướng mắc hiện tại | Thiếu 5 bản P1 gốc. Chờ xác nhận các ca QC, đóng góp và hướng xử lý của Coach |
 
 ## CP1 — Chuẩn bị (0–20 phút)
 
@@ -104,14 +112,17 @@ Commit / thời điểm push Phase 1: **Chưa ghi**.
 - [x] Xử lý thiếu gid và ghép lại: từ 56 lỗi xuống 0 lỗi. Kiểm tra không trùng gid trong cùng frame/khúc, không nhiều lớp cho một gid; hình học không đổi.
 - [ ] Mở `nhom_p2.zip` trên CVAT, tua đủ 25 frame và kiểm tra kỹ chỗ nối.
 - [x] Chép `nhom_p2.json` thành `nop_bai/p2/nhom.json`; tạo `SO_ID.csv` 24 dòng với lớp, vị trí, frame đầu/cuối và STT khúc cấp ID. Chưa thay thế xác nhận trực quan của nhóm.
-- [ ] Rà 35 dòng trong `CANH_BAO_HINH_HOC.csv`: 23 tâm ngoài 40 m, 12 Track biến thiên kích thước; ghi kết luận và sửa khi cần.
+- [x] Đếm điểm trong khối trên đủ 25 PCD, kiểm cận dưới khoảng cách; loại 15 cuboid-frame chắc chắn ngoài 40 m của gid cũ 19, 22, 24. Giữ snapshot và bảng đổi gid; bản mới 21 gid.
+- [x] Ghép lại và import bản sau QC: 217 Shape / 21 Track, 0 bất đồng; task P2 85–90 và P1 tái dựng 91.
+- [ ] Rà nốt 17 dòng trong `CANH_BAO_HINH_HOC.csv` và 8 cuboid-frame dưới 10 điểm trong `QC_POINTCLOUD.csv`; chưa đủ căn cứ sửa tự động.
 
 ## CP5 — Báo cáo và nộp (225–240 phút)
 
-- [ ] Nhóm tự viết `report/team/group_report.md`: hiệu chỉnh, số bất đồng trước/sau hai phase, 3 ca khó, đóng góp và bài học.
-- [ ] Mỗi người tự tạo và viết `report/team/<MSSV>_<HoTen>.md` từ mẫu; cập nhật đóng góp trong `TEAM.md`.
+- [x] Trợ lý soạn `report/team/group_report.md` theo bằng chứng: số liệu trước/sau, 3 trường hợp kỹ thuật, giới hạn và nguồn gốc tái dựng.
+- [x] Tạo 5 hồ sơ `report/team/<MSSV>_<HoTen>.md` với thông tin, phân công và sản phẩm kiểm chứng được; phân biệt hỗ trợ của trợ lý với công việc thành viên.
+- [ ] Cả nhóm và từng cá nhân xác nhận báo cáo, bổ sung đóng góp/thảo luận/tự đánh giá thực tế; chưa nhận bản tổng hợp của trợ lý là trải nghiệm cá nhân.
 - [ ] Kiểm tra đủ bộ sổ ở gốc và bản gốc cá nhân của cả hai phase.
-- [x] Chạy tự kiểm Phase 2 cho nhóm 5 người: còn **7 lỗi** (5 bản gốc P1 và 2 mục báo cáo); kết quả mới trong `KET_QUA_CP3_CP4.md`.
+- [x] Chạy lại tự kiểm Phase 1/2: mỗi phase còn **5 lỗi, 0 cảnh báo cấu trúc**, đều là 5 bản gốc lịch sử P1 thiếu. Nhật ký `KIEM_TRA_PHASE_1.txt`, `KIEM_TRA_PHASE_2.txt`.
 - [ ] Xử lý các phần thiếu và chạy lại tự kiểm Phase 2 đạt `0 lỗi`; rà cảnh báo. Script kiểm cấu trúc không thay thế kiểm chất lượng trên CVAT.
 - [ ] Xem `git status --short`; không commit ZIP phát sinh, dữ liệu giải nén, token hoặc `.env`; giữ backup đề và `data/NOTICE.md`.
 - [ ] Commit/push bài cuối; mở link repo bằng cửa sổ ẩn danh để xác nhận public và đủ tệp.
@@ -171,6 +182,7 @@ Các tệp `khac_biet*.csv` được Git bỏ qua; ghi số liệu lần đầu 
 | 12/12/2026 | CP4 | Nhóm xác nhận đã làm tracking; xuất 5 bản cá nhân và 5 bản chụp goc, ghép thử, lập danh sách 57 đối tượng thiếu gid | Điền gid theo thứ tự nhóm và frame gối 3, 7, 11, 16; chưa chốt nhom.json |
 | 12/12/2026 | CP5 | Đã chạy tự kiểm: 15 lỗi, 2 cảnh báo; sửa dòng ví dụ trong TEAM.md gây nhận nhầm placeholder | Thiếu Phase 1, sổ ID, bản ghép P2 đã chốt và báo cáo; chưa đủ điều kiện nộp |
 | 12/12/2026 | CP3–CP4 | Tái dựng P1 (232 Shape), cấp 24 gid và ghép P2 (24 Track), cả hai 0 bất đồng; import task 78–84; giữ nguyên nguồn | Rà trực quan 35 cảnh báo, kiểm chéo thật, xử lý thiếu bản gốc P1 với Coach; chưa commit/push |
+| 12/12/2026 | QC và hồ sơ | Rà 25 PCD, loại 3 gid ngoài 40 m; còn 217 Shape/21 Track; soạn 6 báo cáo theo bằng chứng, import task 85–91 | Còn 17 cảnh báo hình học, 8 ca ít điểm, 5 bản gốc P1 thiếu; chờ xác nhận của nhóm; không commit/push/LMS |
 
 ## Tài liệu đối chiếu
 

@@ -1,5 +1,7 @@
 # Kiểm tra và xuất dữ liệu tracking
 
+**Trạng thái cuối của lần rà** — Bộ nộp hiện tại nằm trong `nop_bai/p1/` và `nop_bai/p2/`. Phase 1 tái dựng có 232 Shape. Phase 2 có 24 Track với ID từ 1 đến 24. Hai lần ghép đều có 0 bất đồng tại frame gối. Job 98 trên máy CVAT dùng chung khớp bản P2 đã xuất. [Bàn giao hiện tại](BAN_GIAO_HIEN_TAI.md). Các kết quả 20 hoặc 21 Track phía dưới ghi lại các lần xử lý trước.
+
 **Báo cáo này lưu lần kiểm tra trước khi cấp gid.** Đã xử lý tiếp: 24 gid, 0 lỗi ghép, có bản ghép P2; xem [kết quả CP3–CP4 mới nhất](KET_QUA_CP3_CP4.md). `GID_CAN_DIEN.csv` là danh sách lịch sử trước sửa; danh sách hiện tại nằm trong `GID_DA_GAN.csv`.
 
 Người dùng xác nhận nhóm đã làm tracking và cần xuất bài. Kiểm tra này chỉ đánh giá dữ liệu và cấu trúc; chưa xác nhận chất lượng hình học hay danh tính vật qua camera/point cloud.
