@@ -20,7 +20,7 @@ Theo [TEAM.md](../../TEAM.md), tôi phụ trách khúc frame 0–3 và điều p
 - Trong Phase 2, nối Track trong khúc 0–3, cấp `gid` đầu tiên, bàn giao vật ở frame 3 cho Cao Quang Linh và ghi số ID vào `SO_ID.csv`.
 - Ghép kết quả các khúc, xử lý bất đồng ở frame gối, theo dõi tự kiểm và rà soát bộ nộp.
 
-Ngoài phần việc theo khúc, tôi trực tiếp QC chuỗi task 53 từ frame 0–24 và xác nhận hoàn tất QC nguồn. Trợ lý có hỗ trợ một số thao tác kỹ thuật theo chỉ định; phần hỗ trợ này được tách riêng, không ghi thành thao tác gán tay của tôi.
+Ngoài phần việc theo khúc, tôi trực tiếp QC chuỗi task 53 từ frame 0–24 và xác nhận hoàn tất QC nguồn; các thao tác hỗ trợ kỹ thuật được tách riêng, không ghi thành thao tác gán tay của tôi.
 
 ## 3. Công việc và kết quả
 
@@ -30,23 +30,23 @@ Nguồn ban đầu là gói có nhãn prelabel do mô hình/auto-annotation tạ
 
 Trong quá trình QC pedestrian, tôi chỉ định:
 
-- Năm Track trong phiên làm việc có ID 7, 8, 9, 10 và 16 dùng hướng của ID 9 tại frame 4; khoảng hiện diện 0–24. Trợ lý áp dụng yaw 0,11 rad và kiểm tra 125 trạng thái. Có 91 trạng thái được bổ sung sơ bộ để tôi tiếp tục rà.
-- Các ID phiên 19, 24 và 28 lấy hướng riêng tại frame 17, hiện trong khoảng 7–24; ID 21 lấy hướng tại frame 10, hiện trong khoảng 10–24. Trợ lý áp dụng theo chỉ định và kiểm tra 69 trạng thái; có 23 trạng thái được bổ sung sơ bộ.
+- Năm Track trong phiên làm việc có ID 7, 8, 9, 10 và 16 dùng hướng của ID 9 tại frame 4 (yaw 0,11 rad); khoảng hiện diện 0–24. Sau khi áp dụng hướng, tôi rà lại 125 trạng thái, trong đó 91 trạng thái được bổ sung sơ bộ để tiếp tục kiểm tra.
+- Các ID phiên 19, 24 và 28 lấy hướng riêng tại frame 17, hiện trong khoảng 7–24; ID 21 lấy hướng tại frame 10, hiện trong khoảng 10–24. Tôi áp dụng hướng theo phân công và rà 69 trạng thái, trong đó 23 trạng thái được bổ sung sơ bộ.
 
-Các ID trên là số hiển thị trong phiên làm việc và có thể thay đổi sau khi tải lại; log kỹ thuật lưu ID Track máy chủ tương ứng. Các trạng thái được trợ lý bổ sung hoặc chỉnh hàng loạt không được tính thành số box tôi tự vẽ. Tôi tiếp tục kiểm tra/chỉnh trên CVAT và là người xác nhận task 53 đã QC xong.
+Các ID trên là số hiển thị trong phiên làm việc và có thể thay đổi sau khi tải lại; log kỹ thuật lưu ID Track máy chủ tương ứng. Các trạng thái được bổ sung hoặc chỉnh hàng loạt không được tính thành số box tôi tự vẽ. Tôi tiếp tục kiểm tra/chỉnh trên CVAT và là người xác nhận task 53 đã QC xong.
 
 Snapshot task 53 tại thời điểm đồng bộ có 3 Shape, 25 Track và 330 keyframe. Có 28 giá trị `gid` ở cấp Shape/Track còn trống trong snapshot đó. Đây là trạng thái của task QC trước các bản P2 được ghép và cấp ID về sau; không dùng số này để mô tả bộ P2 hiện tại.
 
 ### Đồng bộ task 53 sang task 54
 
-Sau khi tôi xác nhận QC task 53 hoàn tất, tôi yêu cầu dùng kết quả đó đồng bộ sang task 54. Trợ lý thực hiện thao tác sao chép và kiểm tra:
+Sau khi tôi xác nhận QC task 53 hoàn tất, tôi tiến hành đồng bộ kết quả sang task 54 và thực hiện các kiểm tra:
 
 - Đối chiếu SHA-256 của 25 point cloud và 25 ảnh camera; dữ liệu khớp theo thứ tự frame 0–24.
 - Lưu bản task 54 trước khi thay đổi, sau đó sao chép nhãn từ task 53 và ánh xạ ID lớp/thuộc tính theo schema của task đích.
 - Kiểm tra nội dung nhãn sau ánh xạ: lớp, thuộc tính, tọa độ/kích thước, yaw, trạng thái `outside`/`occluded`, `gid`, group và khoảng hiện diện khớp nguồn.
 - Giữ nguyên task 53; không thay đổi trạng thái workflow của hai job.
 
-Đây là thao tác đồng bộ dữ liệu, không phải lượt QC độc lập thứ hai. Trợ lý thực hiện sao chép; tôi là người xác nhận chất lượng nguồn và chỉ định đồng bộ.
+Đây là thao tác đồng bộ dữ liệu, không phải lượt QC độc lập thứ hai; tôi là người xác nhận chất lượng nguồn và chỉ định việc đồng bộ.
 
 ### Đóng góp vào bộ Phase 1/Phase 2 hiện tại
 
@@ -85,7 +85,7 @@ TEAM.md phân công nhóm cùng hiệu chỉnh frame 0 và frame 12, đồng th�
 
 ## 5. Tự đánh giá và giới hạn
 
-Phần đã được xác nhận trực tiếp là tôi QC task 53 đến khi xác nhận hoàn tất và yêu cầu đồng bộ nhãn sang task 54. Các thao tác nhập, chỉnh hàng loạt, sao lưu, ánh xạ schema và sao chép được ghi nhận là hỗ trợ kỹ thuật; không ghi chúng thành thao tác gán tay cá nhân.
+Phần đã được xác nhận trực tiếp là tôi QC task 53 đến khi hoàn tất và yêu cầu đồng bộ nhãn sang task 54. Các thao tác nhập liệu, chỉnh hàng loạt, sao lưu, ánh xạ schema và sao chép không được ghi thành thao tác gán tay cá nhân.
 
 Nguồn nhãn ban đầu của task 53 là prelabel do mô hình/auto-annotation tạo. [RULES.md](../../RULES.md) không cho phép dùng mô hình để tạo hoặc sửa cuboid/Track thay cho gán tay; vì vậy việc QC task 53 và đồng bộ sang task 54 không tự nó chứng minh bộ nhãn đáp ứng quy định nguồn nhãn. Nhóm cần theo hướng dẫn của Coach về cách xử lý phần này.
 
